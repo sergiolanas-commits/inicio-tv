@@ -1,0 +1,5 @@
+
+# Llaves: nunca se suben (regla de Process Lab)
+.env
+.env.*
+!.env.example
