@@ -1,0 +1,11 @@
+{
+  "name": "inicio-tv",
+  "version": "1.4.0",
+  "description": "Pantalla de inicio para teles Samsung Tizen con TizenBrew: reloj, clima, perfiles y widgets",
+  "packageType": "app",
+  "appName": "Inicio",
+  "appPath": "app/index.html",
+  "serviceFile": "service.js",
+  "keys": [],
+  "license": "MIT"
+}
